@@ -12,4 +12,6 @@ To look more professional you can make animation on the words ( Example: **STROK
 
 After finish the lettering animation put this at the end of intro and start put images in beginning to start animating this images. 
 
-**TIPS: You can use (G) to mask and erase what you don't want show in video. You can use this masks to select only what u want animate of a image or word, another thing, we animating something in movement is nice blur them to make prettier animation**
+**TIPS: You can use (G) to mask and erase what you don't want show in video. You can use this masks to select only what u want animate of a image or word**
+
+When animating something in movement is nice **blur** them to make prettier animation
